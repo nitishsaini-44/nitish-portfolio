@@ -14,7 +14,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/nitish-s044/",
   location: "Jaipur, Rajasthan",
   availability: "Seeking an Internship / SDE Roles",
-  resume: "https://drive.google.com/file/d/1TaL7AZ4_gx6WIW4wO4POAKc-5OJBRoLO/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1SbCP6Uh8pFfp_oEAYTipWM3MQ1YKOZ-Z/view?usp=drivesdk",
   collegeId: "2023KUEC2080",
 };
 
